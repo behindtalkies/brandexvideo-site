@@ -45,8 +45,8 @@ Format: `- [ ] slug | primary keyword | working H1 | category | internal links t
 - [x] 2026-11-18 screen-recording-to-short-video | screen recording video editing | How to Turn a Screen Recording Into a Watchable Short Video | Editing Technique | /services/screen-recording-editing, /for/saas-founders
 - [x] 2026-11-20 carousel-vs-reel-which-performs | carousel vs reel | Carousel vs Reel in 2026: Which Performs Better, and When to Convert | Platform Guide | /services/carousel-to-video
 - [x] 2026-11-20 music-licensing-for-reels-and-tiktok | music licensing for reels | Music Licensing for Reels, TikTok and Shorts: What Business Accounts Can Use | Platform Guide | /services/reels-editing, /services/tiktok-editing
-- [ ] day-in-the-life-video-structure | day in the life video | How to Structure a Day-in-the-Life Video People Finish Watching | Editing Technique | /services/day-in-the-life-editing
-- [ ] duet-and-stitch-strategy-for-brands | tiktok stitch strategy | Duet and Stitch Strategy for Brands: Riding Trends Without Looking Desperate | Platform Guide | /services/duet-stitch-editing
+- [x] 2026-11-23 day-in-the-life-video-structure | day in the life video | How to Structure a Day-in-the-Life Video People Finish Watching | Editing Technique | /services/day-in-the-life-editing
+- [x] 2026-11-23 duet-and-stitch-strategy-for-brands | tiktok stitch strategy | Duet and Stitch Strategy for Brands: Riding Trends Without Looking Desperate | Platform Guide | /services/duet-stitch-editing
 
 ## D. Industry guides (persona × video, each links to its /for/ page)
 - [ ] reels-for-dentists-what-to-post | reels for dentists | Reels for Dentists: 15 Video Ideas Patients Actually Watch | Industry Guide | /for/dentists, /for/doctors
