@@ -49,8 +49,8 @@ Format: `- [ ] slug | primary keyword | working H1 | category | internal links t
 - [x] 2026-11-23 duet-and-stitch-strategy-for-brands | tiktok stitch strategy | Duet and Stitch Strategy for Brands: Riding Trends Without Looking Desperate | Platform Guide | /services/duet-stitch-editing
 
 ## D. Industry guides (persona × video, each links to its /for/ page)
-- [ ] reels-for-dentists-what-to-post | reels for dentists | Reels for Dentists: 15 Video Ideas Patients Actually Watch | Industry Guide | /for/dentists, /for/doctors
-- [ ] video-marketing-for-chiropractors | video marketing for chiropractors | Video Marketing for Chiropractors: Why Adjustment Clips Go Viral | Industry Guide | /for/chiropractors
+- [x] 2026-11-25 reels-for-dentists-what-to-post | reels for dentists | Reels for Dentists: 15 Video Ideas Patients Actually Watch | Industry Guide | /for/dentists, /for/doctors
+- [x] 2026-11-25 video-marketing-for-chiropractors | video marketing for chiropractors | Video Marketing for Chiropractors: Why Adjustment Clips Go Viral | Industry Guide | /for/chiropractors
 - [ ] short-form-video-for-lawyers-ethically | short form video for lawyers | Short-Form Video for Lawyers: Growing an Audience Without Breaking Bar Rules | Industry Guide | /for/lawyers
 - [ ] reels-for-real-estate-agents-that-get-listings | reels for real estate agents | Reels for Real Estate Agents That Actually Get Listings | Industry Guide | /for/real-estate-agents
 - [ ] video-content-for-financial-advisors-compliance | video content for financial advisors | Video Content for Financial Advisors: Compliance-Safe Formats That Grow | Industry Guide | /for/financial-advisors
