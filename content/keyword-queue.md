@@ -51,8 +51,8 @@ Format: `- [ ] slug | primary keyword | working H1 | category | internal links t
 ## D. Industry guides (persona × video, each links to its /for/ page)
 - [x] 2026-11-25 reels-for-dentists-what-to-post | reels for dentists | Reels for Dentists: 15 Video Ideas Patients Actually Watch | Industry Guide | /for/dentists, /for/doctors
 - [x] 2026-11-25 video-marketing-for-chiropractors | video marketing for chiropractors | Video Marketing for Chiropractors: Why Adjustment Clips Go Viral | Industry Guide | /for/chiropractors
-- [ ] short-form-video-for-lawyers-ethically | short form video for lawyers | Short-Form Video for Lawyers: Growing an Audience Without Breaking Bar Rules | Industry Guide | /for/lawyers
-- [ ] reels-for-real-estate-agents-that-get-listings | reels for real estate agents | Reels for Real Estate Agents That Actually Get Listings | Industry Guide | /for/real-estate-agents
+- [x] 2026-11-27 short-form-video-for-lawyers-ethically | short form video for lawyers | Short-Form Video for Lawyers: Growing an Audience Without Breaking Bar Rules | Industry Guide | /for/lawyers
+- [x] 2026-11-27 reels-for-real-estate-agents-that-get-listings | reels for real estate agents | Reels for Real Estate Agents That Actually Get Listings | Industry Guide | /for/real-estate-agents
 - [ ] video-content-for-financial-advisors-compliance | video content for financial advisors | Video Content for Financial Advisors: Compliance-Safe Formats That Grow | Industry Guide | /for/financial-advisors
 - [ ] tiktok-for-med-spas | tiktok for med spas | TikTok for Med Spas: What to Film, What to Avoid, What Converts | Industry Guide | /for/med-spas, /for/estheticians
 - [ ] instagram-reels-for-fitness-coaches | reels for fitness coaches | Instagram Reels for Fitness Coaches: From Workout Clips to Paying Clients | Industry Guide | /for/fitness-coaches, /for/coaches
