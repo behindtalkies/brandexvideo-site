@@ -53,8 +53,8 @@ Format: `- [ ] slug | primary keyword | working H1 | category | internal links t
 - [x] 2026-11-25 video-marketing-for-chiropractors | video marketing for chiropractors | Video Marketing for Chiropractors: Why Adjustment Clips Go Viral | Industry Guide | /for/chiropractors
 - [x] 2026-11-27 short-form-video-for-lawyers-ethically | short form video for lawyers | Short-Form Video for Lawyers: Growing an Audience Without Breaking Bar Rules | Industry Guide | /for/lawyers
 - [x] 2026-11-27 reels-for-real-estate-agents-that-get-listings | reels for real estate agents | Reels for Real Estate Agents That Actually Get Listings | Industry Guide | /for/real-estate-agents
-- [ ] video-content-for-financial-advisors-compliance | video content for financial advisors | Video Content for Financial Advisors: Compliance-Safe Formats That Grow | Industry Guide | /for/financial-advisors
-- [ ] tiktok-for-med-spas | tiktok for med spas | TikTok for Med Spas: What to Film, What to Avoid, What Converts | Industry Guide | /for/med-spas, /for/estheticians
+- [x] 2026-11-30 video-content-for-financial-advisors-compliance | video content for financial advisors | Video Content for Financial Advisors: Compliance-Safe Formats That Grow | Industry Guide | /for/financial-advisors
+- [x] 2026-11-30 tiktok-for-med-spas | tiktok for med spas | TikTok for Med Spas: What to Film, What to Avoid, What Converts | Industry Guide | /for/med-spas, /for/estheticians
 - [ ] instagram-reels-for-fitness-coaches | reels for fitness coaches | Instagram Reels for Fitness Coaches: From Workout Clips to Paying Clients | Industry Guide | /for/fitness-coaches, /for/coaches
 - [ ] podcast-clips-for-social-media | podcast clips for social media | Podcast Clips for Social Media: How to Cut 10 Shorts From Every Episode | Industry Guide | /for/podcasters, /services/youtube-shorts-editing
 - [ ] video-for-saas-founders-linkedin | saas founder linkedin video | LinkedIn Video for SaaS Founders: The Formats That Drive Demo Requests | Industry Guide | /for/saas-founders, /services/linkedin-video-editing
