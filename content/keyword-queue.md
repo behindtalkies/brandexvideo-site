@@ -55,8 +55,8 @@ Format: `- [ ] slug | primary keyword | working H1 | category | internal links t
 - [x] 2026-11-27 reels-for-real-estate-agents-that-get-listings | reels for real estate agents | Reels for Real Estate Agents That Actually Get Listings | Industry Guide | /for/real-estate-agents
 - [x] 2026-11-30 video-content-for-financial-advisors-compliance | video content for financial advisors | Video Content for Financial Advisors: Compliance-Safe Formats That Grow | Industry Guide | /for/financial-advisors
 - [x] 2026-11-30 tiktok-for-med-spas | tiktok for med spas | TikTok for Med Spas: What to Film, What to Avoid, What Converts | Industry Guide | /for/med-spas, /for/estheticians
-- [ ] instagram-reels-for-fitness-coaches | reels for fitness coaches | Instagram Reels for Fitness Coaches: From Workout Clips to Paying Clients | Industry Guide | /for/fitness-coaches, /for/coaches
-- [ ] podcast-clips-for-social-media | podcast clips for social media | Podcast Clips for Social Media: How to Cut 10 Shorts From Every Episode | Industry Guide | /for/podcasters, /services/youtube-shorts-editing
+- [x] 2026-12-02 instagram-reels-for-fitness-coaches | reels for fitness coaches | Instagram Reels for Fitness Coaches: From Workout Clips to Paying Clients | Industry Guide | /for/fitness-coaches, /for/coaches
+- [x] 2026-12-02 podcast-clips-for-social-media | podcast clips for social media | Podcast Clips for Social Media: How to Cut 10 Shorts From Every Episode | Industry Guide | /for/podcasters, /services/youtube-shorts-editing
 - [ ] video-for-saas-founders-linkedin | saas founder linkedin video | LinkedIn Video for SaaS Founders: The Formats That Drive Demo Requests | Industry Guide | /for/saas-founders, /services/linkedin-video-editing
 - [ ] reels-for-restaurants-and-food-trucks | reels for restaurants | Reels for Restaurants and Food Trucks: The Formats That Fill Tables | Industry Guide | /for/restaurants, /for/food-trucks
 - [ ] video-content-for-therapists-boundaries | video content for therapists | Video Content for Therapists: Growing a Practice Without Crossing Boundaries | Industry Guide | /for/therapists
