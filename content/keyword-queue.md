@@ -57,8 +57,8 @@ Format: `- [ ] slug | primary keyword | working H1 | category | internal links t
 - [x] 2026-11-30 tiktok-for-med-spas | tiktok for med spas | TikTok for Med Spas: What to Film, What to Avoid, What Converts | Industry Guide | /for/med-spas, /for/estheticians
 - [x] 2026-12-02 instagram-reels-for-fitness-coaches | reels for fitness coaches | Instagram Reels for Fitness Coaches: From Workout Clips to Paying Clients | Industry Guide | /for/fitness-coaches, /for/coaches
 - [x] 2026-12-02 podcast-clips-for-social-media | podcast clips for social media | Podcast Clips for Social Media: How to Cut 10 Shorts From Every Episode | Industry Guide | /for/podcasters, /services/youtube-shorts-editing
-- [ ] video-for-saas-founders-linkedin | saas founder linkedin video | LinkedIn Video for SaaS Founders: The Formats That Drive Demo Requests | Industry Guide | /for/saas-founders, /services/linkedin-video-editing
-- [ ] reels-for-restaurants-and-food-trucks | reels for restaurants | Reels for Restaurants and Food Trucks: The Formats That Fill Tables | Industry Guide | /for/restaurants, /for/food-trucks
+- [x] 2026-12-07 video-for-saas-founders-linkedin | saas founder linkedin video | LinkedIn Video for SaaS Founders: The Formats That Drive Demo Requests | Industry Guide | /for/saas-founders, /services/linkedin-video-editing
+- [x] 2026-12-07 reels-for-restaurants-and-food-trucks | reels for restaurants | Reels for Restaurants and Food Trucks: The Formats That Fill Tables | Industry Guide | /for/restaurants, /for/food-trucks
 - [ ] video-content-for-therapists-boundaries | video content for therapists | Video Content for Therapists: Growing a Practice Without Crossing Boundaries | Industry Guide | /for/therapists
 - [ ] reels-for-hairstylists-and-barbers | reels for hairstylists | Reels for Hairstylists and Barbers: Transformation Clips That Book Chairs | Industry Guide | /for/hairstylists, /for/barbers
 - [ ] video-marketing-for-contractors-and-roofers | video marketing for contractors | Video Marketing for Contractors and Roofers: Job-Site Clips That Win Bids | Industry Guide | /for/contractors, /for/roofers
