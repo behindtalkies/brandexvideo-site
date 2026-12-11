@@ -61,8 +61,8 @@ Format: `- [ ] slug | primary keyword | working H1 | category | internal links t
 - [x] 2026-12-07 reels-for-restaurants-and-food-trucks | reels for restaurants | Reels for Restaurants and Food Trucks: The Formats That Fill Tables | Industry Guide | /for/restaurants, /for/food-trucks
 - [x] 2026-12-09 video-content-for-therapists-boundaries | video content for therapists | Video Content for Therapists: Growing a Practice Without Crossing Boundaries | Industry Guide | /for/therapists
 - [x] 2026-12-09 reels-for-hairstylists-and-barbers | reels for hairstylists | Reels for Hairstylists and Barbers: Transformation Clips That Book Chairs | Industry Guide | /for/hairstylists, /for/barbers
-- [ ] video-marketing-for-contractors-and-roofers | video marketing for contractors | Video Marketing for Contractors and Roofers: Job-Site Clips That Win Bids | Industry Guide | /for/contractors, /for/roofers
-- [ ] reels-for-course-creators-selling | reels for course creators | Reels for Course Creators: The 3 Video Types That Sell Courses | Industry Guide | /for/course-creators
+- [x] 2026-12-11 video-marketing-for-contractors-and-roofers | video marketing for contractors | Video Marketing for Contractors and Roofers: Job-Site Clips That Win Bids | Industry Guide | /for/contractors, /for/roofers
+- [x] 2026-12-11 reels-for-course-creators-selling | reels for course creators | Reels for Course Creators: The 3 Video Types That Sell Courses | Industry Guide | /for/course-creators
 - [ ] short-form-video-for-plastic-surgeons | video marketing for plastic surgeons | Short-Form Video for Plastic Surgeons: Patient-Safe Content That Builds Trust | Industry Guide | /for/plastic-surgeons, /for/dermatologists
 - [ ] reels-for-veterinarians | reels for veterinarians | Reels for Veterinarians: Why Pet Clinics Are Winning on Instagram | Industry Guide | /for/veterinarians
 - [ ] video-content-for-physiotherapists | video content for physiotherapists | Video Content for Physiotherapists: Exercise Clips That Bring In Patients | Industry Guide | /for/physiotherapists
